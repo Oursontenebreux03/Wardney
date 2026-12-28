@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+.env*
+
+# Tes données financières ne doivent JAMAIS être publiées sur GitHub.
+wardney-backup-*
+wardney-sauvegarde-*
+wardney-transactions-*
+wardney-historique-*
+*.csv
